@@ -1,2 +1,0 @@
-@tailwind base;@tailwind components;@tailwind utilities;
-body{margin:0;background:#443b43;color:#533c32;font-family:monospace}button{background:#fff0d5;border:3px solid #795844;box-shadow:3px 3px #503d37;padding:7px;cursor:pointer;border-radius:4px}button:active{transform:translate(2px,2px);box-shadow:none}button:disabled{opacity:.45} .panel{background:#fff0d5;border:4px solid #795844;box-shadow:5px 5px #503d37;padding:12px}canvas{image-rendering:pixelated;touch-action:none;width:100%;height:100%;object-fit:fill}
