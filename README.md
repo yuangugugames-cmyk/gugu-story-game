@@ -1,13 +1,20 @@
-# 咕咕物語 Gugu Story
+# Gugu Story V3
 
-## 本機執行
-Node.js 18+：
+React + TypeScript + Vite project.
 
+## Run
 ```bash
 npm install
 npm run dev
 ```
+Build:
+```bash
+npm run build
+```
 
-正式建置：`npm run build`。Vercel Framework Preset 選 Vite，Build Command `npm run build`，Output Directory `dist`。
-
-操作：A/D 或方向鍵左右移動；E 與附近咕咕互動；點擊咕咕開啟互動面板。手機可使用畫面左下角方向鍵。進度自動儲存於瀏覽器 localStorage。
+V3 updates:
+- Merged outdoor yard with horizontal camera scrolling and a tilled field.
+- Click the house door to enter the indoor room.
+- Indoor room is drawn with wood flooring and walls, never outdoor grass.
+- Persistent day/night clock with a sun-to-moon progress indicator and sky color cycle.
+- Pets autonomously walk toward the bed and lie down at night; summoned pets continue following until unsummoned.
