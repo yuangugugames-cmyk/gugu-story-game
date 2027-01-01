@@ -38,7 +38,7 @@ const goods: Record<string, {
     price: number;
     food?: number;
     hp?: number;
-}> = { 橡果: { price: 12, food: 25 }, 小魚乾: { price: 25, food: 45 }, 麻糬: { price: 40, food: 80 }, 回血藥水: { price: 50, hp: 30 }, 床: { price: 1000 }, 食盆: { price: 200 } };
+}> = { 橡果: { price: 12, food: 25 }, 小魚乾: { price: 25, food: 45 }, 麻糬: { price: 40, food: 80 }, 回血藥水: { price: 50, hp: 30 }, 床: { price: 300 }, 食盆: { price: 200 } };
 const clamp = (v: any, min: number, max: number, def: number) => { const n = Number(v); return Math.max(min, Math.min(max, Number.isFinite(n) ? n : def)); };
 function fresh(): Save { return { coins: 500, hp: 100, max: 100, x: 430, scene: 0, mute: false, bag: { 橡果: 3, 小魚乾: 1, 回血藥水: 1 }, furniture: [], pets: [{ name: '灰咕咕', color: '#a1a3b1', trait: traits[Math.floor(Math.random() * 6)], hp: 100, max: 100, hunger: 80, mood: 70, bond: 20, atk: 12, x: 350, task: '待機', due: 0, follow: false, scene: 1 }, { name: '藍咕咕', color: '#71b9e5', trait: traits[Math.floor(Math.random() * 6)], hp: 100, max: 100, hunger: 80, mood: 70, bond: 20, atk: 12, x: 390, task: '待機', due: 0, follow: false, scene: 1 }], log: '歡迎來到咕咕物語！', tasks: freshTasks(), clock: 0.08 }; }
 function load(): Save { try {
