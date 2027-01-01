@@ -15,3 +15,14 @@
   .scene{width:100%;height:auto;aspect-ratio:16/9;min-height:0;max-height:none}
   .nav{margin-top:8px;gap:6px}
 }
+
+
+/* 第九次改造：只收掉直向手機底部多餘留白，恢復直向原有場景比例 */
+@media (orientation:portrait) and (max-width:700px){
+  html,body,#root{min-height:0;height:auto}
+  body{background:#fff0d5}
+  #root{display:flow-root}
+  .game{min-height:0;height:auto;padding-bottom:6px}
+  .scene{height:min(43svh,340px);min-height:220px;aspect-ratio:auto}
+  .nav{margin-bottom:0}
+}
